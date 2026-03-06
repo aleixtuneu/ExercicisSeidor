@@ -1,0 +1,14 @@
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.AssemblyInfoInputs.cache
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.AssemblyInfo.cs
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.csproj.CoreCompileInputs.cache
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\bin\Debug\net8.0\ExercicisSeidor.exe
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\bin\Debug\net8.0\ExercicisSeidor.deps.json
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\bin\Debug\net8.0\ExercicisSeidor.runtimeconfig.json
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\bin\Debug\net8.0\ExercicisSeidor.dll
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\bin\Debug\net8.0\ExercicisSeidor.pdb
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.dll
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\refint\ExercicisSeidor.dll
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.pdb
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ExercicisSeidor.genruntimeconfig.cache
+C:\Users\aleix\OneDrive\Escritorio\Exercises\ExerciseOne\ExerciseOne\obj\Debug\net8.0\ref\ExercicisSeidor.dll
